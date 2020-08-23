@@ -2,6 +2,11 @@
 
 ## Download Requirements
 1. [Vscode Download](https://code.visualstudio.com/download)
+2. [Git Download](https://git-scm.com/download/win)
+3. [Node Js Download](https://nodejs.org/en/download/)
+
+## Angular Tutorial:
+[Youtube Tuts - Codevolution](https://www.youtube.com/playlist?list=PLC3y8-rFHvwhBRAgFinJR8KHIrCdTkZcZ)
 
 
 ### * Git Collaboration
